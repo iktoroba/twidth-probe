@@ -1,0 +1,17 @@
+[package]
+name = "twidth-probe"
+version = "0.1.0"
+edition = "2021"
+authors = ["Piotr D."]
+license = "MIT"
+description = "Probe terminal width and wrap output safely"
+
+[lib]
+name = "twidth"
+path = "src/lib.rs"
+
+[[bin]]
+name = "twidth"
+path = "src/main.rs"
+
+[dependencies]
